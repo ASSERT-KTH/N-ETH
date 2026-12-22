@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: N-ETH
+repository-code: https://github.com/ASSERT-KTH/N-ETH
+authors:
+- family-names: Ron
+  given-names: Javier
+- family-names: Soto-Valero
+  given-names: César
+- family-names: Zhang
+  given-names: Long
+- family-names: Baudry
+  given-names: Benoit
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: Highly Available Blockchain Nodes With N-Version Design
+  authors:
+  - family-names: Ron
+    given-names: Javier
+  - family-names: Soto-Valero
+    given-names: César
+  - family-names: Zhang
+    given-names: Long
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2024
+  journal: IEEE Transactions on Dependable and Secure Computing
+  doi: 10.1109/TDSC.2023.3346195
+  url: https://arxiv.org/abs/2303.14438
+  identifiers:
+  - type: other
+    value: arXiv:2303.14438
